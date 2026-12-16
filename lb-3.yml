@@ -1,0 +1,8 @@
+---
+- name: Test playbook for lb-3
+  hosts: all
+  gather_facts: true
+  tasks:
+    - name: Hello from lb-3
+      ansible.builtin.debug:
+        msg: "Hello from {{ inventory_hostname }}"
