@@ -1,11 +1,11 @@
 ---
-- name: Long-running playbook that waits 5 minutes
+- name: Long-running playbook that waits 3 minutes
   hosts: all
   gather_facts: false
   tasks:
-    - name: Wait 5 minutes
+    - name: Wait 3 minutes
       ansible.builtin.wait_for:
-        timeout: 300
+        timeout: 180
     - name: Done
       ansible.builtin.debug:
         msg: "i am done with this one"
